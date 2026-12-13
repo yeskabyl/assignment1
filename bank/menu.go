@@ -9,7 +9,7 @@ import (
 
 // Run shows the bank menu until the user chooses 0 (B6).
 func Run(in *bufio.Scanner) {
-	acc := NewBankAccount("KZ001", "Danial")
+	acc := NewBankAccount("KZ001", "Merey")
 
 	for {
 		fmt.Println()
