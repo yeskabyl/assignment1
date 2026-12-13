@@ -8,7 +8,7 @@ import (
 
 // Transaction records one successful deposit or withdrawal.
 type Transaction struct {
-	Type         string 
+	Type         string
 	Amount       float64
 	BalanceAfter float64
 }
